@@ -23,4 +23,4 @@ jobs:
 
       - name: Validate localization files
         run: |
-          python validator.py
+          python validator.py --treat_warnings_as_errors
